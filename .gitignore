@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+.venv/
+
+# Audio files
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
